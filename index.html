@@ -1,0 +1,92 @@
+<title>Invitación Grinch</title>
+
+<style>
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #202020;
+        font-family: Arial, sans-serif;
+    }
+
+    .contenedor {
+        width: 90%;
+        max-width: 420px;
+        perspective: 1200px;
+    }
+
+    .tarjeta {
+        position: relative;
+        width: 100%;
+        transform-style: preserve-3d;
+        transition: transform 1s ease;
+        cursor: pointer;
+    }
+
+    .tarjeta img {
+        display: block;
+        width: 100%;
+        height: auto;
+        backface-visibility: hidden;
+    }
+
+    .frente {
+        position: relative;
+    }
+
+    .dorso {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: rotateY(180deg);
+    }
+
+    .tarjeta.girada {
+        transform: rotateY(180deg);
+    }
+
+    .instruccion {
+        color: white;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 15px;
+    }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <div class="tarjeta" id="tarjeta">
+
+        <img class="frente" src="grinch.frente.png" alt="Frente de la invitación">
+
+        <img class="dorso" src="invitacion.dorso.png" alt="Reverso de la invitación">
+
+    </div>
+
+    <p class="instruccion">Tocá la invitación para girarla ✨</p>
+
+</div>
+
+<script>
+
+    const tarjeta = document.getElementById("tarjeta");
+
+    tarjeta.addEventListener("click", function() {
+
+        tarjeta.classList.toggle("girada");
+
+    });
+
+</script>
+
+</body>
+
+</html>
