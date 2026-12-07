@@ -13,25 +13,23 @@
     }
 
     .contenedor {
-        width: 90%;
-        max-width: 420px;
-        perspective: 1200px;
-    }
+    width: 100vw !important;
+    max-width: none !important;
+    margin: 0;
+    padding: 0;
+    perspective: 1200px;
+}
 
-    .tarjeta {
-        position: relative;
-        width: 100%;
-        transform-style: preserve-3d;
-        transition: transform 1s ease;
-        cursor: pointer;
-    }
+.tarjeta {
+    width: 100%;
+    position: relative;
+}
 
-    .tarjeta img {
-        display: block;
-        width: 100%;
-        height: auto;
-        backface-visibility: hidden;
-    }
+.tarjeta img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
 
     .frente {
         position: relative;
